@@ -12,11 +12,9 @@ Informatics Engineering double-degree student at Universitas Esa Unggul & Nanjin
 
 | Project | Link |
 | --- | --- |
-| Portfolio Page | [Repository](https://github.com/USERNAME/NAMA-REPO-PORTFOLIO) |
-| Yudisium Attendance System | [Repository](https://github.com/USERNAME/NAMA-REPO-YUDISIUM) |
-| Retail Database | [Repository](https://github.com/USERNAME/NAMA-REPO-RETAIL) |
+| Yudisium Attendance System | [Repository](https://github.com/dilan495/presensi-yudisium) |
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dilan495&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dilan495&layout=compact&theme=tokyonight)
